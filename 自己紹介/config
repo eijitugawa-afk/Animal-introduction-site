@@ -1,0 +1,7 @@
+Host github.com.eijitugawa-afk
+    HostName github.com
+    User git
+    Port 22
+    IdentityFile ~/.ssh/eijitugawa-afk
+    TCPKeepAlive yes
+    IdentitiesOnly yes
